@@ -1,8 +1,3 @@
-/**
- * This is a demo page to showcase the theme's color palette.
- * Feel free to replace this with your actual app's logic.
- */
-
 function ColorSwatch({ name, bgClass }: { name: string; bgClass: string }) {
   return (
     <div className="group relative">
@@ -14,7 +9,7 @@ function ColorSwatch({ name, bgClass }: { name: string; bgClass: string }) {
   );
 }
 
-export default function Page() {
+function App() {
   return (
     <main className="min-h-screen bg-background text-foreground">
       {/* Hero Section */}
@@ -22,6 +17,7 @@ export default function Page() {
         <div className="absolute inset-0 bg-gradient-to-br from-primary/5 via-transparent to-accent/5" />
         <div className="relative max-w-5xl mx-auto px-6 py-20">
           <h1 className="text-6xl font-bold tracking-tight text-balance">Ilumap_premium</h1>
+          <p className="mt-4 text-muted-foreground text-lg">React + Vite + Tailwind CSS</p>
         </div>
       </div>
 
@@ -101,3 +97,5 @@ export default function Page() {
     </main>
   );
 }
+
+export default App;
