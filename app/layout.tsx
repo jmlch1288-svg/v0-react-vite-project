@@ -8,7 +8,7 @@ export const metadata: Metadata = {
 };
 
 const _dmSans = DM_Sans({ subsets: ["latin"] });
-const _spaceMono = Space_Mono({ subsets: ["latin"] });
+const _spaceMono = Space_Mono({ subsets: ["latin"], weight: ["400", "700"] });
 
 export default function RootLayout({
   children,
